@@ -1,0 +1,14 @@
+[
+  {
+    "item": "Coffee",
+    "amount": 3500,
+    "paid": true,
+    "note": null
+  },
+  {
+    "item": "Taxi",
+    "amount": 5000,
+    "paid": true,
+    "note": "Work to home"
+  }
+]

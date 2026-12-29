@@ -1,0 +1,21 @@
+Hello Technortal!
+JSON -> JavaScript Object Notation
+RAM -> Random Access Memory (Short Term)
+Long term memory -> HDD, SDD
+Why save with file? -> Persistence (Permanent Storage->Save)
+w - overwrite (replace old text)
+a - append (add new item)
+r - read
+
+JSON format
+[{"key" : "value"},
+"key": "value",
+"key": "value",
+"key": "value"
+]
+
+json.dump-> write to json file
+json.load -> read json file
+
+Serialization
+Deserialization
